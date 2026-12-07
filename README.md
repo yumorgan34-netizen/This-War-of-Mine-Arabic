@@ -22,6 +22,7 @@
 - [التثبيت](#التثبيت)
 - [إذا ظهرت مربعات بدل الحروف](#إذا-ظهرت-مربعات-بدل-الحروف)
 - [التحقق من الحزمة](#التحقق-من-الحزمة)
+- [لقطات من اللعبة](#لقطات-من-اللعبة)
 - [الإزالة والاستعادة](#الإزالة-والاستعادة)
 - [أسطر الأوامر](#أسطر-الأوامر)
 - [أسئلة شائعة](#أسئلة-شائعة)
@@ -100,6 +101,29 @@ certutil -hashfile This_War_of_Mine_Arabic_v1.4.zip SHA256
 |---|---|
 | `ThisWarOfMineArabicPatch.exe` | `3a094833a692594ab3d5cd403cd49c952765ff3468543232ce0137569f990730` |
 | `payload\Arabic.lngp` | `50402b349d7bf19f129833a632527f8d09f6ddc6c339b79be0343c3e50cd656f` |
+
+## لقطات من اللعبة
+
+الصور من داخل اللعبة بعد تثبيت التعريب. اضغط على أي صورة لعرضها بالحجم الكامل.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/01-opening-story.webp"><img src="docs/screenshots/01-opening-story.webp" width="420"></a><br><sub>مقدمة القصة</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/02-main-menu.webp"><img src="docs/screenshots/02-main-menu.webp" width="420"></a><br><sub>القائمة الرئيسية</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/03-shelter-day.webp"><img src="docs/screenshots/03-shelter-day.webp" width="420"></a><br><sub>المخبأ: أشياءُنا وإنهاء اليوم</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/04-diary-note.webp"><img src="docs/screenshots/04-diary-note.webp" width="420"></a><br><sub>مذكرة «خواطر»</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/05-workshop.webp"><img src="docs/screenshots/05-workshop.webp" width="420"></a><br><sub>ورشة الحدادة</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/06-shelter-dialogue.webp"><img src="docs/screenshots/06-shelter-dialogue.webp" width="420"></a><br><sub>حوار داخل المخبأ</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/07-inventory-herbs.webp"><img src="docs/screenshots/07-inventory-herbs.webp" width="420"></a><br><sub>الأشياء والأعشاب في المخزون</sub></td>
+<td align="center" width="50%"></td>
+</tr>
+</table>
 
 ## الإزالة والاستعادة
 
