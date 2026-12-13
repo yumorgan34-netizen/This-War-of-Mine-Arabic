@@ -8,7 +8,7 @@
 ![المنصة](https://img.shields.io/badge/platform-Windows-0b6fc2?style=flat-square)
 ![السعر](https://img.shields.io/badge/price-free-2ea44f?style=flat-square)
 
-[**⬇️ تحميل التعريب v1.4**](https://github.com/yumorgan34-netizen/This-War-of-Mine-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/This-War-of-Mine-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/This-War-of-Mine-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
+[**⬇️ تحميل التعريب v1.5**](https://github.com/yumorgan34-netizen/This-War-of-Mine-Arabic/releases/latest) · [سجل الإصدارات](https://github.com/yumorgan34-netizen/This-War-of-Mine-Arabic/releases) · [الإبلاغ عن مشكلة](https://github.com/yumorgan34-netizen/This-War-of-Mine-Arabic/issues/new) · [ملاحظات الحقوق](NOTICE.md)
 
 </div>
 
@@ -41,8 +41,8 @@
 | **اللعبة** | This War of Mine |
 | **المعرّف على Steam** | [282070](https://store.steampowered.com/app/282070) |
 | **المنصة** | Steam · Windows |
-| **الإصدار** | v1.4 — 2026-12-06 |
-| **حجم التعريب** | 38 م.ب |
+| **الإصدار** | v1.5 — 2026-12-13 |
+| **حجم التعريب** | 39.1 م.ب |
 | **صيغة التوزيع** | حزمة ZIP — مثبّت + ملف لغة واحد |
 
 ## ما الذي يشمله
@@ -86,13 +86,13 @@
 قد يصل التحميل ناقصًا إذا انقطع الاتصال. قارن البصمة قبل التشغيل:
 
 ```bat
-certutil -hashfile This_War_of_Mine_Arabic_v1.4.zip SHA256
+certutil -hashfile This_War_of_Mine_Arabic_v1.5.zip SHA256
 ```
 
 البصمة الصحيحة لهذا الإصدار:
 
 ```text
-81487356a55b1e3b2638493687ce86133907126167547d289ca766328c051396
+564ff26a76c6cd2594c242586d9dfcdcdba4abbfcfb7f0bf046f5db351d19c8f
 ```
 
 وللتحقق من الملفات بعد فك الضغط:
@@ -165,6 +165,10 @@ ThisWarOfMineArabicPatch.exe --uninstall --dir "...\This War of Mine"
 
 ## سجل التغييرات
 
+### v1.5 — 2026-12-13
+
+- بناء جديد للحزمة والمثبّت، وبصمات محدَّثة في `SHA256SUMS.txt`.
+
 ### v1.4 — 2026-12-06
 
 - حزمة لغة كاملة موقّعة بالبصمات: `Arabic.lngp` بحجم 3,639,126 بايت.
@@ -194,7 +198,7 @@ An Arabic localization for This War of Mine: 13,444 of 13,462 strings (99.87%), 
 - **Requirements:** an original Steam copy of This War of Mine (app id 282070) on Windows.
 - **Install:** close the game, run `ThisWarOfMineArabicPatch.exe`, confirm the game folder (auto-detected from Steam, or browse to `steamapps\common\This War of Mine`), press install, then pick Arabic under Options → Language.
 - **Uninstall:** press uninstall in the tool, run `إزالة_التعريب.cmd`, or delete `LocalizationPacks\Arabic.lngp`. Nothing else is touched, and save files are never modified.
-- **Integrity:** `certutil -hashfile This_War_of_Mine_Arabic_v1.4.zip SHA256` should give `81487356a55b1e3b2638493687ce86133907126167547d289ca766328c051396`.
+- **Integrity:** `certutil -hashfile This_War_of_Mine_Arabic_v1.5.zip SHA256` should give `564ff26a76c6cd2594c242586d9dfcdcdba4abbfcfb7f0bf046f5db351d19c8f`.
 - **Font:** the pack carries a substitute font (Courier) because the game's own fonts have no Arabic glyphs; the text is stored shaped in visual order because the engine has no native RTL support.
 
 Download the latest pack from [Releases](https://github.com/yumorgan34-netizen/This-War-of-Mine-Arabic/releases).
